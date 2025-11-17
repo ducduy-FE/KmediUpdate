@@ -1,13 +1,17 @@
-section.about-1.container
+.container 
   div(class='py-4')
     include ../../../global/Breadcrumb/Breadcrumb
-  .scroll-to-section(class='px-14 -xl:px-base')
-    a.item-scroll.active(href="") About Kmedi Group 
-    a.item-scroll(href="") About Kmedi Group 
-    a.item-scroll(href="") About Kmedi Group 
-    a.item-scroll(href="") About Kmedi Group 
-    a.item-scroll(href="") About Kmedi Group 
-  div(class='section-py grid grid-cols-2 gap-base -lg:grid-cols-1')
+
+.container(class='sticky top-[12.4%] z-10')
+  .scroll-to-section.menu(class='px-14 -xl:px-base')
+    a.item-scroll.active(href="#section1") About Kmedi Group 
+    a.item-scroll(href="#section2") About Kmedi Group 
+    a.item-scroll(href="#section3") About Kmedi Group 
+    a.item-scroll(href="#section4") About Kmedi Group 
+    a.item-scroll(href="#section5") About Kmedi Group 
+
+section#section1.about-1.container
+  div( class='section-py grid grid-cols-2 gap-base -lg:grid-cols-1')
     .title-section-about-1.format-content(class='flex flex-col gap-8 -lg:gap-4 pr-3')
       h1.heading-h1.text-primary-1 About Kmedi Group
       -for(let i = 0; i < 2; i++)

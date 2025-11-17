@@ -91,6 +91,7 @@ module.exports = {
     },
     fontFamily: {
       primary: ["Source Sans Pro", "sans-serif"],
+      secondary: ["SVN-Ameyallinda Signature"],
       goldman: ["Goldman", "sans-serif"],
       awesome: ['"Font Awesome 6 Pro"'],
       awesomeSharp: ['"Font Awesome 6 Sharp"'],
@@ -580,7 +581,6 @@ module.exports = {
     }) {
       addBase({});
       addComponents({
-				
         ".heading-h1": {
           fontSize: "calc(48/1920*100rem)",
           fontWeight: "700",

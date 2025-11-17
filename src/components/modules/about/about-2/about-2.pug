@@ -1,6 +1,6 @@
-section.section-about-2.container(class='pb-14 -lg:pb-8 grid grid-cols-2 -lg:grid-cols-1 gap-base') 
+section.section-about-2.container( class='pb-14 -lg:pb-8 grid grid-cols-2 -lg:grid-cols-1 gap-base') 
   -for(let i = 0; i < 2; i++)
-    .element-1-about-2.format-content(class='flex flex-col gap-8 -lg:gap-4 pr-3')
+    .element-1-about-2.format-content(id=`section${i+2}` class='flex flex-col gap-8 -lg:gap-4 pr-3')
       .heading-with-icon-about-2(class='flex items-center gap-8 -lg:gap-4')
         span.icon-about-2
           div(class='w-11')

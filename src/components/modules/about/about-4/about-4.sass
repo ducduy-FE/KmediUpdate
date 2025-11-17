@@ -1,10 +1,14 @@
 .section-about-4 
   @apply section-py 
   .content-about-4
-    @apply flex flex-col gap-base items-center lg:px-11 
+    @apply flex flex-col gap-base items-center
     .heading-title-about-4
       @apply text-center space-y-3
       h2
         @apply heading-h1 text-primary-1
       p
         @apply font-bold body-2
+    .swiper-pagination
+      @apply top-full bg-slate-500
+      .swiper-pagination-bullet-active  
+        @apply bg-primary-1

@@ -1,12 +1,13 @@
-section.section-about-4
+section#section5.section-about-4
   .container.content-about-4
     .heading-title-about-4
       h2 Partner 
       p Working Hand in Hand with Government and Global Partners
-    .swiper.logo-about-4.container
+    .swiper.logo-about-4.container.relative
       .swiper-wrapper
-        - for (let i = 0; i < 8; i++)
+        - for (let i = 0; i < 16; i++)
           .swiper-slide
-            div(class='rem:w-[305px]')
+            div(class=' border-l-[6px] border-primary-1 rounded-1 overflow-hidden')
               div(class='img-ratio ratio:pt-[150_305]')
-                +PugImg('./img/logo-about-4.png')(class='object-cover')
+                +PugImg()(class='object-cover')
+      .swiper-pagination
