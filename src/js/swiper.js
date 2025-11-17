@@ -78,4 +78,19 @@ export function swiperInit() {
 			prevEl: ".section-home-banner .btn-prev",
 		},
 	});
+
+	new Swiper(".section-home-3-slie", {
+		slidesPerView: 1.5,
+		spaceBetween: 125,
+		loop: true,
+		pagination: {
+			el: ".swiper-pagination",
+			type: "progressbar",
+		},
+		modules: [Pagination, Navigation],
+		navigation: {
+			nextEl: ".swiper-button-next",
+			prevEl: ".swiper-button-prev",
+		},
+	});
 }
