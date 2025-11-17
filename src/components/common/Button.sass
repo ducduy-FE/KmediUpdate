@@ -1,11 +1,11 @@
 .btn
 	@apply cursor-pointer select-none transition-all duration-300
-	&.loading
-		@apply bg-transparent #{!important}
-		span,.icon
-			@apply opacity-0
-		&::before
-			content: ''
-			animation-duration: 0.5s
-			@apply w-5 h-5 border-3 border-white/40 border-t-white rounded-full inline-block
-			@apply absolute animate-spin
+	&.btn-primary
+		@apply text-primary-1 px-3 py-2 border rounded-full border-primary-1 body-1 font-bold
+		&:hover
+			@apply text-white bg-primary-1
+		&>i
+			@apply ml-3
+
+	&.btn-primary-out-line
+		@apply text-white bg-primary-1 body-1 font-bold py-3 px-6 border-none rounded-full

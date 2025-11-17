@@ -1,10 +1,10 @@
 import Swiper from "swiper";
-import { Autoplay, Grid, Mousewheel, Navigation, Pagination } from "swiper/modules";
+import { Autoplay, Grid, Mousewheel, Navigation, Pagination, EffectFade } from "swiper/modules";
 
 /**
  * @param swiperInit
  */
-export function swiperInit () {
+export function swiperInit() {
 	$(".swiper-column-auto").each(function (index) {
 		const $this = $(this);
 		// Configuration flagsvideoSetting
@@ -64,6 +64,7 @@ export function swiperInit () {
 		spaceBetween: 0,
 		speed: 1000,
 		effect: "fade",
+		loop: true,
 		autoplay: {
 			delay: 3500,
 		},
@@ -71,11 +72,6 @@ export function swiperInit () {
 		pagination: {
 			el: ".section-home-banner .swiper-pagination",
 			clickable: true,
-			renderBullet: function (index, className) {
-				const slide = this.slides[index];
-				const title = slide.getAttribute("data-title") || `Slide ${index + 1}`;
-				return `<span class="${className}">${title}</span>`;
-			},
 		},
 		navigation: {
 			nextEl: ".section-home-banner .btn-next",
