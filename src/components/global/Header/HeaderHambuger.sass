@@ -95,7 +95,7 @@ body.isOpenMenu
 	input
 		@apply rem:h-[50px]
 		@apply flex-1 border border-primary-1 px-5 border-r-0
-		@apply text-black text-lg font-medium rounded-l-2
+		@apply text-gray-900 text-lg font-medium rounded-l-2
 	button
 		@apply rem:h-[50px] rem:w-[50px] flex-center bg-primary-1 text-white rounded-r-2
 		&::before
@@ -108,15 +108,17 @@ body.isOpenMenu
 		li
 			@apply border-b-primary-1
 			@apply flex-1 border first:border-r-0
-			&.login
-				a
-					@apply bg-primary-1 text-white
 			a
-				@apply w-full flex-center rem:h-[48px] font-semibold text-lg
+				@apply w-full flex-center rem:h-[48px] font-semibold text-lg text-gray-900
+			&:last-child
+				&>a
+					&::before
+						content: "\f4d2"
+						@apply text-lg font-awesome text-gray-900 font-light px-2
 .menu-list
 	@apply mt-4 flex-1 overflow-y-auto block
 	& > ul
-		@apply flex flex-col
+		@apply flex flex-col uppercase
 		& > li
 			@apply border-b border-gray-200
 			& > a

@@ -2,11 +2,13 @@ import AOS from "aos";
 import lozad from "lozad";
 import { setBackgroundElement, detectCloseElement, buttonToTop, clickScrollToDiv, appendCaptchaASP, menuSpy, stickElementToEdge } from "./helper";
 import { header } from "./header";
+import { swiperInit } from "./swiper";
 $(document).ready(function () {
 	setBackgroundElement();
 	stickElementToEdge();
 	menuSpy();
 	header.init();
+	swiperInit()
 });
 
 /*==================== Aos Init ====================*/

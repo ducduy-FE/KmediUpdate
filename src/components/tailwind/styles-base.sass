@@ -97,8 +97,6 @@
 	body.disable-scroll
 		@apply overflow-hidden
 	.format-content
-		p
-			@apply mb-3
 		ul
 			@apply list-disc pl-5 flex flex-col gap-3 mb-3
 	.overlay-black
@@ -130,3 +128,20 @@
 			transition: visibility 1s
 			visibility: hidden
 			@apply mb-0
+	.img-bg
+		@apply relative
+		&::before
+			content: ""
+			@apply left-0 top-0 w-full h-full absolute bg-liner-header z-5
+.text-banner
+	&>h3
+		@apply rem:text-[30px] font-black mb-6  md:rem:text-[40px]  lg:rem:text-[60px]
+	&>p
+		@apply  title-20 md:title-28 lg:rem:text-[36px] font-normal
+.page-banner-main,.swiper
+	.swiper-pagination
+		@apply absolute bottom-25 w-auto right-[calc(285/1920*100%)] left-[unset]
+	.swiper-pagination-bullet
+		@apply w-5 h-1 bg-white/50 rounded-full
+	.swiper-pagination-bullet-active
+		@apply bg-white w-15

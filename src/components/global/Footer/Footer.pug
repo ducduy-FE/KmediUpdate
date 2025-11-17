@@ -1,2 +1,71 @@
 footer 
-    h1(class="round")
+	.bg-footer(class="relative")
+		.bg-top-footer(class="w-full rem:h-[493px] absolute bg-[url(../img/bg-footer.svg)] left-0 -top-[calc(340/493*100%)] -z-1")
+
+		.container(class="px-16 ")
+			.container-main
+				.container-item
+					h2 Address 
+					ul
+						li
+							a(href="") 
+								span Head Office: 
+								|34/15 Chungmu-teoro, Seo-gu, Busan, Korea
+						li
+							a(href="") 
+								span KMEDIC Center: 
+								| 5F, Hung-woo Building, Chung-gu, Busan, Korea
+				.container-item 
+					ul
+						li 
+							h2 Information
+						li
+							a(href="") 
+								span Tel: 
+								| +82-51-463-3868
+						li
+							a(href="") 
+								span Fax: 
+								| +82-51-464-3869
+						li
+							a(href="") 
+								span Email: 
+								| info@kmedigroup.com
+				.container-item 
+					h2 Quick links
+					ul
+						li
+							a(href="") About us 
+						li
+							a(href="") Services
+						li
+							a(href="") Hospital
+						li
+							a(href="") News
+						li
+							a(href="") Contact 
+				.container-item
+					.contact-top 
+						h2 Get news of upgradation
+						.email
+							input(type="text" placeholder="Email")
+							<i class="fa-light fa-paper-plane-top"></i>
+					.contact-bottom 
+						h2 Connect with us
+						.icon-footer-contact 
+							ul 
+								li
+									a(href="") <i class="fa-brands fa-weixin"></i>
+								li
+									a(href="" ) <i class="fa-brands fa-line"></i>
+								li
+									a(href="") <i class="fa-light fa-comment-sms"></i>
+								li
+									a(href="") Zalo
+		.bg-white.py-3
+			.container(class="px-16 -lg:py-10 -md:px-0")
+				.flex.items-center.gap-6
+					.logo-footer(class="rem:w-[174px] ")
+						.img-ratio(class="ratio:pt-[60_174]")
+							+PugImg("./img/logo-footer.svg")
+					p.text-gray-500 © 2025 Kmedi Group. All Rights Reserved. Website designed by CanhCam. 

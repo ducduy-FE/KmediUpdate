@@ -1,6 +1,6 @@
 @import 'HeaderHambuger'
 header
-	@apply sticky
+	@apply sticky z-10 top-0
 .bg-header
 	@apply w-full h-full flex
 	.bg-header-l
@@ -38,8 +38,8 @@ header
 				.language-trigger
 					@apply cursor-pointer text-primary-1 font-medium flex items-center gap-2
 				.language-menu
-					@apply absolute left-0 top-full bg-white shadow-md rounded-md  min-w-[120px] overflow-hidden
-					@apply transition-all duration-300 opacity-0 invisible translate-y-2
+					@apply absolute right-0 top-full bg-white shadow-md rounded-md  min-w-[120px] overflow-hidden
+					@apply transition-all duration-300 opacity-0 invisible translate-y-2 z-10
 					li
 						a
 							@apply block px-4 py-2 hover:bg-primary-1 hover:text-white text-gray-700
@@ -68,7 +68,7 @@ header
 							&>a
 								@apply block transition-300
 								&:hover
-									@apply text-white
+									@apply text-white z-10
 
 					&>a
 						@apply relative pb-1
@@ -83,7 +83,7 @@ header
 					content: "\f002"
 					@apply title-20 text-white font-awesome font-light
 				input
-					@apply bg-transparent focus:outline-none flex justify-center
+					@apply bg-transparent focus:outline-none flex justify-center -xl:w-full
 				input::placeholder
 					@apply text-white body-4
 			.hamburger-mobile

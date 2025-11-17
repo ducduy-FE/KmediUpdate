@@ -26,9 +26,14 @@ mixin HeaderLanguageHorizontal()
 		li.wpml-ls-item
 			a(href="") 
 				span.wpml-ls-native VN
-mixin BtnPrimary(text="")
-	a(href="" class='btn-primary btn ' + attributes.class)
+mixin BtnPrimary(text)
+	a(href="" class='btn btn-primary items-center max-w-[180px] rem:h-[50px]' + attributes.class)
 		span=text
+		|<i class="fa-light fa-arrow-right-long "></i>
+mixin BtnPrimary-Outline(text)
+	a(href="" class='btn btn-primary-out-line items-center' + attributes.class)
+		span=text
+		|<i class="fa-light fa-arrow-right-long ml-6"></i>
 mixin HeaderMenu()
 	.header-menu 
 		ul 
@@ -60,13 +65,19 @@ mixin dropdownContent(title)
 	a(href="#")= title
 	ul
 		li
-			a(href="") Lorem ipsum dolor sit amet.
+			a(href="") Factory - OEM ODM
 		li
-			a(href="") Lorem ipsum dolor sit amet.
+			a(href="") Plastic Surgery Hospital
 		li
-			a(href="") Lorem ipsum dolor sit amet.
+			a(href="") Health Service Center
 		li
-			a(href="") Lorem ipsum dolor sit amet.
+			a(href="") Ophthalmology Hospital
+		li
+			a(href="") Medical Exhibition
+		li
+			a(href="") Medical Equipment 
+		li
+			a(href="") Investment Promotion Center
 mixin btn-next()
 	.btn.btn-next(class="w-12 h-12 border border-none bg-white  flex justify-center items-center rounded-2 ")
 		<i class="fa-light fa-angle-left text-gray-500 "></i>

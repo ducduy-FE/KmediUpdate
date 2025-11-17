@@ -1,0 +1,39 @@
+.bg-footer
+	@apply bg-primary-1
+	.container-main
+		@apply flex justify-between py-3 md:py-6 lg:py-12 flex-wrap -lg:gap-5 -md:gap-3
+	.container-item
+		@apply text-white rem:w-[304px]
+		&>ul
+			&>li
+				&>a
+					@apply body-2
+					&>span
+						@apply text-white/50
+		&:nth-child(odd)
+			@apply flex flex-col gap-2 md:gap-4 lg:gap-6
+			&>ul
+				@apply flex flex-col gap-4 -md:gap-2
+		&:nth-child(even)
+			&>ul
+				@apply flex flex-col gap-2 md:gap-4 lg:gap-6
+		.contact-top,.contact-bottom
+			@apply flex flex-col gap-2 md:gap-4 lg:gap-6
+		.contact-top
+			@apply mb-8
+			.email
+				@apply max-w-[304px] rem:h-[48px] bg-white rounded-full flex items-center justify-between p-3
+				&>input
+					@apply bg-transparent flex-1 focus:outline-none h-full text-gray-gray-900
+				&>i
+					@apply text-primary-1 title-24
+.icon-footer-contact
+	&>ul
+		@apply flex gap-2
+		&>li
+			@apply w-12 h-12 bg-white flex justify-center items-center rounded-full
+			&:last-child
+				&>a
+					@apply font-semibold
+			&>a,i
+				@apply title-24 text-primary-1
