@@ -1,0 +1,32 @@
+.content-left
+	&>h2
+		@apply text-primary-1
+	&>p
+		@apply line-clamp-4
+.home-2-left
+	@screen -md
+		background-position: left 1%
+.title-home-2
+	&>h2
+		@apply text-primary-1 title-48 font-bold mb-5
+	&>p
+		@apply  font-bold
+.home-2-right
+	&>ul
+		@apply body-1 max-w-[690px] flex flex-col gap-1
+		&>li
+			@apply flex gap-5 border py-3 px-10 rounded-r-full relative
+			&::before
+				content: ""
+				@apply absolute top-0 left-0 h-full w-0  bg-primary-1  opacity-0 transition-300
+			&:hover
+				&::before
+					@apply opacity-100 rem:w-[80px]
+				.icon-section-2
+					@apply text-white
+				&>a
+					@apply text-primary-1
+			.icon-section-2
+				@apply title-24 text-primary-1 mr-6 transition-300 relative z-1
+			&>a
+				@apply flex-1 relative z-1 transition-300

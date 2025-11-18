@@ -73,9 +73,11 @@ module.exports = {
 		container: {
 			center: true,
 			padding: {
-				DEFAULT: "0px",
+				DEFAULT: "15px",
 				md: "30px",
-				xl: "calc(20/1920*100rem)",
+				lg: "calc(20/1920*100rem)",
+				xl: "0px"
+
 			},
 			screens: {
 				xs: "100vw",
@@ -591,7 +593,7 @@ module.exports = {
 					},
 				},
 				'.title-32': {
-					fontSize: '22px',
+					fontSize: '32px',
 					lineHeight: '1.1',
 				},
 				'.title-28': {

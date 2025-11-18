@@ -1,0 +1,21 @@
+section
+	.section-home-2(class="bg-primary-2 w-full h-[840px] grid grid-cols-2 -lg:grid-cols-1 ")
+		.home-2-left(class="bg-[url(../img/Rectangle140.png)] flex justify-end items-end  ")
+			.content-left(class="body-2 max-w-[700px] p-10 bg-linner-home rounded-tl-3 flex flex-col gap-5 rem:h-[235px]")
+				h2 FACTORY - OEM ODM
+				p Lorem ipsum dolor sit amet consectetur. In molestie ipsum quam nam id aliquam et. Sed sed nisl a sagittis ipsum sollicitudin sit. Molestie ipsum quam nam id aliquam et. Sed sed nisl a sagittis ipsum sollicitudin sit.
+		.home-2-right(class="border-l-[15px] border-primary-1")
+			div(class="pt-11 px-13 max-w-[690px]")
+				.title-home-2(class="body-1 pt-15 pb-12")
+					h2 Services 
+					p Lorem ipsum dolor sit amet consectetur. Viverra amet sed mi morbi adipiscing id mauris. Cursus ultricies ut diam eu tempor.
+			ul
+				-const arrCont=[{icon:"fa-light fa-folder",content:"FACTORY - OEM ODM"},{icon:"fa-regular fa-hospital",content:"PLASTIC SURGERY HOSPITAL"},{icon:"fa-light fa-user-nurse",content:"HEALTH SERVICE CENTER"},{icon:"fa-light fa-eye",content:"OPHTHALMOLOGY HOSPITAL"},{icon:"fa-light fa-building",content:"OPHTHALMOLOGY HOSPITAL"},{icon:"fa-light fa-display-medical",content:"MEDICAL EQUIPMENT"},{icon:"fa-light fa-building-columns",content:"INVESTMENT PROMOTION CENTER"}]
+				each item in arrCont
+					li
+						.icon-section-2
+							i(class=item.icon)
+						a(href="" )=item.content 
+
+
+
