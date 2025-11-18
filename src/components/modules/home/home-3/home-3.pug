@@ -2,7 +2,7 @@ section.section-home-3
 	.container(class="pt-15 pb-10 -lg:section-py flex justify-center items-center gap-5 flex-col")
 		h2 Hospital
 		p Your Gateway to Trusted Korean Hospitals
-		.button-section(class=" flex gap-2 items-center")
+		.button-section(class=" flex gap-2 items-center  flex-wrap -md:justify-center")
 			-for(let i = 0 ; i<3 ; i++)
 				a(href="") Ophthalmology
 	div(class="ml-[calc(260/1920*100%)]")
@@ -22,4 +22,10 @@ section.section-home-3
 										p BGSS Eye Clinic Has Maintained Its Position as a Leading Institution in the Development and Innovation of Vision Correction Surgery, With Over 602,000 Clinical Experiences and Expertise.
 								div(class="mt-4")
 									+BtnPrimary("Explore more")(class="ml-1")
-			.swiper-pagination
+		.scroll(class="mt-base flex items-center gap-4 py-3")
+			.swiper-scrollbar
+				.swiper-scrollbar-drag
+			.indicator-swipe.active
+				<i class="fa-light fa-angle-left"></i>
+				img(src="./img/hand.svg" alt="" class="hand px")
+				<i class="fa-light fa-angle-right"></i>

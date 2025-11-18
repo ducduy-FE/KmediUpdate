@@ -1,5 +1,5 @@
 import Swiper from "swiper";
-import { Autoplay, Grid, Mousewheel, Navigation, Pagination, EffectFade } from "swiper/modules";
+import { Autoplay, Grid, Mousewheel, Navigation, Pagination, EffectFade, Scrollbar } from "swiper/modules";
 
 /**
  * @param swiperInit
@@ -83,14 +83,18 @@ export function swiperInit() {
 		slidesPerView: 1.5,
 		spaceBetween: 125,
 		loop: true,
-		pagination: {
-			el: ".swiper-pagination",
-			type: "progressbar",
+		scrollbar: {
+			el: ".swiper-scrollbar",
+			hide: false,
+			draggable: true,
 		},
-		modules: [Pagination, Navigation],
+		modules: [Autoplay, Scrollbar],
 		navigation: {
 			nextEl: ".swiper-button-next",
 			prevEl: ".swiper-button-prev",
 		},
+		pagination: {
+			bulletElement: ".swiper-scrollbar"
+		}
 	});
 }

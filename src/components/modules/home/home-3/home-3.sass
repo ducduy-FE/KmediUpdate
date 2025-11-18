@@ -21,5 +21,17 @@
 		&>.content
 			&>p
 				@apply body-2
-.section-home-3-slie
-	@apply mb-2
+.section-home-3
+	div
+		.section-home-3-slie
+			@apply mb-2
+		.swiper-scrollbar
+			@apply h-[2px] my-4 static
+		.swiper-scrollbar-drag
+			@apply w-5 h-5 bg-primary-1 -mt-2 ml-5 #{!important}
+		.swiper-scrollbar-horizontal
+			@apply max-w-[1248px]
+.indicator-swipe
+	@apply flex justify-center items-center px-4 py-2 gap-2 bg-[#E3FBF4] bg-opacity-40 rounded-full
+	&>i
+		@apply title-32 text-primary-1

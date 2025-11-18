@@ -593,7 +593,7 @@ module.exports = {
 					},
 				},
 				'.title-32': {
-					fontSize: '22px',
+					fontSize: '32px',
 					lineHeight: '1.1',
 				},
 				'.title-28': {
