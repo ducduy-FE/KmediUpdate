@@ -30,10 +30,10 @@ mixin BtnPrimary(text)
 	a(href="" class='btn btn-primary items-center max-w-[180px] rem:h-[50px]' + attributes.class)
 		span=text
 		|<i class="fa-light fa-arrow-right-long "></i>
-mixin BtnPrimary-Outline(text)
-	a(href="" class='btn btn-primary-out-line items-center' + attributes.class)
+mixin Btn-Outline(text)
+	a(href="" class='btn btn-primary-out-linse items-center ' + attributes.class)
 		span=text
-		|<i class="fa-light fa-arrow-right-long ml-6"></i>
+		|<i class="fa-light fa-arrow-right-long ml-2"></i>
 mixin HeaderMenu()
 	.header-menu 
 		ul 
@@ -98,3 +98,10 @@ mixin Breadcrumb-custom(items)
 			if !isLast
 				//- thanh ngăn cách ngắn giữa các phần tử
 				span(class="inline-block w-[1px] h-[13px] bg-gray-400 rounded mx-1")
+
+
+
+mixin Btn-Primary(text)
+	a(href="" class='btn-default ' + attributes.class)
+		span= text
+		block

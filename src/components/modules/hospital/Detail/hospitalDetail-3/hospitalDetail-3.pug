@@ -1,0 +1,13 @@
+section(class='!pb-0 section-py container')
+  .content-section-hospital-3(class='flex gap-base items-center -md:flex-col')
+    .list-content-section-hospital-3
+      h2 Why Choose BGSS
+      -for(let i = 0; i < 3; i++ )
+        .flex.gap-5.items-center
+          .icon-content
+            div(class='img-ratio ratio:pt-[1_1]')
+              +PugImg('./img/icon-home-plus.svg')(class='fill-primary-1')
+          p Long-standing institution with a large volume of successful cases
+    .image-section-hospital-3
+      div(class='img-ratio ratio:pt-[530_800px]')
+        +PugImg()(class='rounded-4')

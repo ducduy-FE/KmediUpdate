@@ -1,0 +1,11 @@
+section.section-py.container
+  .title-heading-hospital-4 
+    h2 Gallery
+    div(class='flex gap-2 px-12 md:w-[calc(370/1110*100%)] w-full justify-center')
+      +Btn-Primary('Image')(class='active xl:w-[calc(180/370*100%)] text-center')
+      +Btn-Primary('Video')(class='xl:w-[calc(180/370*100%)] text-center')
+  .list-content-hospital-4
+    -for(let i = 0; i < 5; i++)
+      .item-content-hospital-4
+        .box-img.img-ratio
+          +PugImg()(class='rounded-3')

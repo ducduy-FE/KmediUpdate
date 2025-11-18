@@ -1,0 +1,16 @@
++btn-primary
+
+.title-heading-hospital-4
+  @apply space-y-5 flex-center flex-col
+  h2
+    @apply heading-h1 text-primary-1
+.list-content-hospital-4
+  @apply mt-15 flex flex-wrap gap-base lg:gap-x-5 xl:gap-x-10 justify-between
+  .item-content-hospital-4
+    @apply w-[calc(440/1400*100%)] -md:w-full
+    .box-img
+      @apply ratio:pt-[285_440]
+    &:first-child,&:nth-child(2)
+      @apply w-[calc(680/1400*100%)] -md:w-full 
+      .box-img
+        @apply ratio:pt-[440_680]

@@ -1,0 +1,20 @@
+section(class=' xl:!pb-15 section-py bg-primary-2') 
+  .container(class='xl:space-y-15 space-y-10')
+    .title-header-hospital-2
+      h2 Main Services
+      p Lorem ipsum dolor sit amet consectetur. Quis neque adipiscing arcu arcu bibendum consequat nec. Enim integer id lacus lorem at. Phasellus tempor convallis tortor fermentum diam blandit Dictumst ullamcorper.
+    .content-hospital-2
+      -for(let i = 0; i < 6; i++ )
+        .item-content-hospital-2
+          div(class='img-ratio ratio:pt-[410_440]')
+            +PugImg()(class='rounded-2  ')
+          .title-item-content-hospital-2
+            p Refractive surgery: LASIK, LASEK <br/> and SMILE
+          .desc-item-content-hospital-2
+            p Lorem ipsum dolor sit amet consectetur. Quis neque adipiscing arcu arcu bibendum consequat nec. Enim integer id lacus lorem at. Phasellus tempor convallis tortor fermentum diam blandit Dictumst ullamcorper.
+          div(class='lg:pt-6 ')
+            +Btn-Primary('Explore more')
+              <i class="fa-light fa-arrow-right-long"></i>
+    .btn-show-more
+      +Btn-Primary('More services')
+        <i class="fa-light fa-arrow-right-long"></i>
