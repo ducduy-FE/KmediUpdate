@@ -749,6 +749,18 @@ module.exports = {
 						paddingBottom: "calc(80/1920*100rem)",
 					},
 				},
+				".section-py": {
+					paddingLeft: "calc(40/1920*100rem)",
+					paddingRight: "calc(40/1920*100rem)",
+					[`@media (min-width: ${theme('screens.lg')})`]: {
+						paddingLeft: "calc(60/1920*100rem)",
+						paddingRight: "calc(60/1920*100rem)",
+					},
+					[`@media (min-width: ${theme('screens.xl')})`]: {
+						paddingLeft: "calc(80/1920*100rem)",
+						paddingRight: "calc(80/1920*100rem)",
+					},
+				},
 				".transition-all": {
 					transition: "all 200ms ease",
 				},
