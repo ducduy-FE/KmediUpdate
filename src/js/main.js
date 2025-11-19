@@ -29,10 +29,11 @@ AOS.init({
   offset: 100,
 });
 /*==================== Lazyload JS ====================*/
+
 const observer = lozad(); // lazy loads elements with default selector as '.lozad'
 observer.observe();
-
 window.lozad = observer.observe();
+
 document.addEventListener("DOMContentLoaded", function () {
   document.addEventListener("click", function (event) {
     const headerNav = document.getElementById("header-nav-list");
