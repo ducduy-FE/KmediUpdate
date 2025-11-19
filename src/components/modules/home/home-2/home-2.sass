@@ -15,11 +15,12 @@
 	&>ul
 		@apply body-1 max-w-[690px] flex flex-col gap-1
 		&>li
-			@apply flex gap-5 border py-3 px-10 rounded-r-full relative
+			@apply flex gap-5 border py-3 pl-10 rounded-r-full relative
 			&::before
 				content: ""
 				@apply absolute top-0 left-0 h-full w-0  bg-primary-1  opacity-0 transition-300
 			&:hover
+				@apply bg-white
 				&::before
 					@apply opacity-100 rem:w-[80px]
 				.icon-section-2

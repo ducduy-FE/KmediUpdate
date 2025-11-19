@@ -1,0 +1,30 @@
+section.section-home-4 
+	.container 
+		.flex(class="justify-center items-center flex-col  p-15 -lg:section-py")
+			h2 News 
+			div(class="mt-8")
+				+BtnPrimary("Explore more")(class="ml-1")
+		.new-home-4
+			.flex(class="gap-11 -lg:gap-base -xl:flex-col")
+				.card-left(class="w-[calc(640/1400*100%)] -xl:w-full")
+					div(class=" rounded-4 shadow-md flex justify-center flex-col items-center max-w-[640px] -xl:max-w-full")
+						div(class="rem:w-[640px] -xl:w-full")
+							.img-ratio(class="ratio:pt-[466_640] rounded-3 ")
+								+PugImg()
+						.card-text 
+							.date(class="body-4 text-gray-500") 
+								p 18/11/20205
+							.card-content(class="pb-12") 
+								h4 Build Strong Immunity Naturally: Proven Health Tips
+								p Lorem ipsum dolor sit amet consectetur. Diam vel ultrices scelerisque sollicitudin et aliquet ridiculus accumsan. Elementum nulla neque lacus id quis aliquet pulvinar nulla. Dictumst mattis tortor eu at aliquam. Dictum integer neque nisi phasellus nisl aliquam.
+				.card-right(class = "w-[calc(714/1400*100%)] grid grid-cols-2 gap-x-11 gap-y-4 -xl:w-full -xl:gap-base -md:grid-cols-1")
+					-for(let i = 0 ; i <4 ; i++)
+						.card-right-item(class="rounded-4 shadow-md flex justify-center flex-col items-center max-w-[320px] -xl:flex-row -md:max-w-full  ")
+							div(class="rem:w-[320px] ")
+								.img-ratio(class="ratio:pt-[234_320] rounded-3")
+									+PugImg()
+							.card-text
+								.date(class="body-4 text-gray-500") 
+									p 18/11/20205
+								.card-content 
+									h5 Build Strong Immunity Naturally: Proven Health Tips
