@@ -1,6 +1,9 @@
 .content-1-hospital-1
   @extend .format-content
-  @apply w-2/3 -lg:w-full space-y-5
+  @apply col-span-8 space-y-5
 .content-2-hospital-1
-  @apply w-1/3 -lg:w-full flex flex-col gap-7 -lg:gap-4
+  @apply col-span-4 -lg:w-full flex flex-col gap-7 -lg:gap-4
   @apply bg-primary-1 p-base text-white
+  div:nth-child(2)
+    p
+      @apply pb-4.5

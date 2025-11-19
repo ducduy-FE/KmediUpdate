@@ -1,5 +1,4 @@
 +btn-primary
-  
 .title-header-hospital-2
   @apply lg:w-[calc(910/1400*100%)] w-full flex flex-col items-center mx-auto 
   @apply space-y-5
@@ -9,12 +8,7 @@
     @apply text-justify body-1 -md:line-clamp-3
 .content-hospital-2
   @apply grid lg:grid-cols-3 md:grid-cols-2 grid-cols-1 gap-base
-  .item-content-hospital-2
-    @apply space-y-5
-    .title-item-content-hospital-2
-      @apply heading-h2 text-primary-1 line-clamp-2
-    .desc-item-content-hospital-2
-      @apply body-1 line-clamp-2
+  +card-service
 .btn-show-more
   @apply flex justify-center
   .btn-default

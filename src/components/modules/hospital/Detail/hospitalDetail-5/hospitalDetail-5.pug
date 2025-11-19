@@ -1,0 +1,13 @@
+section.section-py
+  .container(class='lg:space-y-10 space-y-4')
+    .title-heading-hospital-5
+      h2 Other Hospital
+    .swiper.swiper-service
+      .swiper-wrapper
+        -for(let i = 0; i < 6; i++ )
+          .swiper-slide
+            +card-service()
+      +Btn-Primary()(class='space-x-0 px-3.5 btn-prev')
+          <i class="fa-light fa-arrow-left"></i>
+      +Btn-Primary()(class='space-x-0 px-3.5 btn-next')
+          <i class="fa-light fa-arrow-right"></i>

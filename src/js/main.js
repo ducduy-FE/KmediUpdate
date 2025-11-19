@@ -8,9 +8,10 @@ import {
   appendCaptchaASP,
   menuSpy,
   stickElementToEdge,
-} from "./helper";
+  } from "./helper";
 import { header } from "./header";
 import { swiperInit } from "./swiper";
+import { tabsletInit } from "./tabslet";
 $(document).ready(function () {
   setBackgroundElement();
   stickElementToEdge();
@@ -20,6 +21,7 @@ $(document).ready(function () {
     return document.querySelector("header").offsetHeight;
   });
   swiperInit();
+  tabsletInit();
 });
 
 /*==================== Aos Init ====================*/

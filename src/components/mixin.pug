@@ -100,8 +100,45 @@ mixin Breadcrumb-custom(items)
 				span(class="inline-block w-[1px] h-[13px] bg-gray-400 rounded mx-1")
 
 
-
 mixin Btn-Primary(text)
-	a(href="" class='btn-default ' + attributes.class)
+	div(class='btn-default ' + attributes.class)
 		span= text
 		block
+
+mixin card-service()
+	.item-service-hospital
+		div(class='img-ratio ratio:pt-[410_440]')
+			+PugImg()(class='rounded-2  ')
+		.title-item-service-hospital
+			p Refractive surgery: LASIK, LASEK <br/> and SMILE
+		.desc-item-service-hospital
+			p Lorem ipsum dolor sit amet consectetur. Quis neque adipiscing arcu arcu bibendum consequat nec. Enim integer id lacus lorem at. Phasellus tempor convallis tortor fermentum diam blandit Dictumst ullamcorper.
+		div(class='lg:pt-6 ')
+			a(href="#") 
+				+Btn-Primary('Explore more')
+					<i class="fa-light fa-arrow-right-long"></i>
+
+mixin box-service-hospital()
+	.box-card-hospital
+		.img-card-hospital
+			.box-img
+				+PugImg()
+		.card-section-home-3
+			h3 BGSS Eye Clinic
+			.main-content 
+				.icon 
+					<i class="fa-light fa-stethoscope"></i>
+				.content 
+					p BGSS Eye Clinic Has Maintained Its Position as a Leading Institution in the Development and Innovation of Vision Correction Surgery, With Over 602,000 Clinical Experiences and Expertise.
+			a( href='/hospitalDetail.html' class="mt-4")
+				+Btn-Primary("Explore more")
+					<i class="fa-light fa-arrow-right-long"></i>
+
+mixin navigation-hospital()
+	.navigation-hospital
+		a(href="") 
+			+Btn-Primary('1')(class='rounded-1 active')
+		a(href="") 
+			+Btn-Primary('2')(class='rounded-1 ')
+		a(href="") 
+			+Btn-Primary('3')(class='rounded-1 ')

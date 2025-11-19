@@ -1,0 +1,26 @@
+.wrap
+  @apply flex flex-col items-center
+  .change-tabslet
+    @apply flex flex-col gap-5 items-center xl:pb-15 pb-5
+    @apply w-[calc(908/1400*100%)] -lg:w-full
+    h1
+      @apply heading-h1 text-primary-1
+    p
+      @apply body-1 text-justify
+    &>ul
+      scrollbar-width: none
+      @apply overflow-x-scroll -md:w-screen flex gap-2 -md:px-2
+      &>li
+        .btn-default
+          @apply cursor-pointer select-none transition-all duration-300
+          @apply px-4 py-2 body-1 font-bold space-x-2 rounded-full
+          @apply text-primary-1 border border-primary-1 inline-block
+          @apply hover:text-white hover:bg-primary-1
+      .active
+        .btn-default
+          @apply text-white bg-primary-1
+  .tabslet-content
+    @apply flex flex-col gap-base
+    +box-service-hospital
+.navigation-hospital
+  @apply flex gap-4 justify-center xl:mt-10 mt-5

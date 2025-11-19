@@ -1,0 +1,26 @@
+section
+  div(class='py-2')
+      include ../../../global/Breadcrumb/Breadcrumb
+  .container.section-py
+    .wrap(data-toggle="tabslet")
+      .change-tabslet
+        h1 Hospital
+        p Lorem ipsum dolor sit amet consectetur. Quis neque adipiscing arcu arcu bibendum consequat nec. Enim integer id lacus lorem at. Phasellus tempor convallis tortor fermentum diam blandit Dictumst ullamcorper.
+        ul.tabslet-tab
+          li.active
+            a(href="#tab1" class='btn-default') Ophthalmology
+          li
+            a(href="#tab2" class='btn-default') Ophthalmology
+          li
+            a(href="#tab3" class='btn-default') Ophthalmology
+      .tabslet-content.active#tab1
+        -for(let i = 0; i < 4; i++)
+          +box-service-hospital()
+      .tabslet-content.active#tab2
+        -for(let i = 0; i < 4; i++)
+          +box-service-hospital()
+      .tabslet-content.active#tab3
+        -for(let i = 0; i < 4; i++)
+          +box-service-hospital()
+    +navigation-hospital()
+  div(class='rem:h-[180px] -xl:hidden')
