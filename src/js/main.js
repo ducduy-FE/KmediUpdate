@@ -2,13 +2,9 @@ import AOS from "aos";
 import lozad from "lozad";
 import {
   setBackgroundElement,
-  detectCloseElement,
-  buttonToTop,
-  clickScrollToDiv,
-  appendCaptchaASP,
   menuSpy,
   stickElementToEdge,
-  } from "./helper";
+} from "./helper";
 import { header } from "./header";
 import { swiperInit } from "./swiper";
 import { tabsletInit } from "./tabslet";
@@ -17,11 +13,8 @@ $(document).ready(function () {
   stickElementToEdge();
   menuSpy();
   header.init();
-  clickScrollToDiv(".item-scroll", () => {
-    return document.querySelector("header").offsetHeight;
-  });
-  swiperInit();
-  tabsletInit();
+  swiperInit(); 
+  tabsletInit()
 });
 
 /*==================== Aos Init ====================*/

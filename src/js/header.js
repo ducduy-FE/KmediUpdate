@@ -9,18 +9,21 @@ export const header = {
 	scrollActive: function () {
 		let height = $("header").height();
 		if ($(window).scrollTop() > height) {
-			$("header").addClass("active");
+		$("header").addClass("active");
 		} else {
 			$("header").removeClass("active");
 		}
 	},
 	mobile: function () {
-		$(".header-hamburger").on("click", function () {
+		$(".header-hambuger").on("click", function () {
 			$(this).toggleClass("active");
 			$("body").toggleClass("isOpenMenu");
 		});
 	},
-
+	initVariable: function () {
+		const height = $("header").height();
+		document.documentElement.style.setProperty("--header-height", `${height}px`);
+	},
 	accordionMenu: function () {
 		$('.navbar-mobile .menu-list .has-children > a').on('click', function (e) {
 			e.preventDefault();
@@ -44,18 +47,13 @@ export const header = {
 			$("html, body").animate({ scrollTop: 0 }, 600);
 		});
 	},
-	initVariable: function () {
-		const height = $("header").height();
-		document.documentElement.style.setProperty(
-			"--header-height",
-			`${height}px`
-		);
-	},
+
 	init: function () {
 		headerSearch();
 		header.scrollActive();
 		header.mobile();
 		header.initVariable();
+
 		header.accordionMenu();
 		header.scrollUp();
 	},
