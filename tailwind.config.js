@@ -501,6 +501,9 @@ module.exports = {
 				10: "10",
 			},
 			lineHeight: {
+				1: "1",
+				1.1: "1.1",
+				1.2: "1.2",
 				1.125: "1.125",
 				1.3: "1.3",
 				1.33: "1.33",
@@ -561,6 +564,63 @@ module.exports = {
 		plugin(function ({ addBase, addComponents, addVariant, matchUtilities, addUtilities, theme }) {
 			addBase({});
 			addComponents({
+				'.heading-1': {
+					fontWeight: '700',
+					lineHeight: '1.25',
+					fontSize: 'calc(36/1920*100rem)', // 4xl
+					[`@media (min-width: ${theme('screens.md')})`]: {
+						fontSize: 'calc(36/1920*100rem)', // still 4xl
+					},
+					[`@media (min-width: ${theme('screens.xl')})`]: {
+						fontSize: 'calc(48/1920*100rem)', // 6xl
+					},
+				},
+				'.heading-2': {
+					fontWeight: '700',
+					lineHeight: '1.35',
+					fontSize: '18px',
+					[`@media (min-width: ${theme('screens.lg')})`]: {
+						fontSize: 'clamp(18px,calc(24/1920*100rem),calc(24/1920*100rem))', // 2xl
+					},
+				},
+				'.heading-3': {
+					fontWeight: '700',
+					lineHeight: '1.3',
+					fontSize: 'calc(36/1920*100rem)',
+					[`@media (min-width: ${theme('screens.lg')})`]: {
+						fontSize: 'clamp(28px,calc(36/1920*100rem),calc(36/1920*100rem))', // 2xl
+					},
+				},
+				'.heading-4': {
+					fontWeight: '700',
+					lineHeight: '1.4',
+					fontSize: '16px',
+					[`@media (min-width: ${theme('screens.lg')})`]: {
+						fontSize: 'clamp(16px,calc(18/1920*100rem),calc(18/1920*100rem))', // 2xl
+					},
+				},
+				'.heading-5': {
+					fontWeight: '700',
+					lineHeight: '1.4',
+					fontSize: '18px',
+					[`@media (min-width: ${theme('screens.lg')})`]: {
+						fontSize: 'clamp(18px,calc(20/1920*100rem),calc(20/1920*100rem))', // 2xl
+					},
+				},
+				'.heading-banner': {
+					fontWeight: '900',
+					lineHeight: '1.25',
+					fontSize: 'calc(36/1920*100rem)', // 4xl
+					[`@media (min-width: ${theme('screens.md')})`]: {
+						fontSize: 'calc(40/1920*100rem)', // 5xl
+					},
+					[`@media (min-width: ${theme('screens.lg')})`]: {
+						fontSize: 'calc(48/1920*100rem)', // 6xl
+					},
+					[`@media (min-width: ${theme('screens.xl')})`]: {
+						fontSize: 'calc(60/1920*100rem)', // 64
+					},
+				},
 				'.title-64': {
 					fontWeight: '700',
 					fontSize: 'calc(36/1920*100rem)', // 4xl
@@ -614,6 +674,32 @@ module.exports = {
 						fontSize: 'calc(20/1920*100rem)', // xl
 					},
 				},
+				'.body-1': {
+					'font-size': 'calc(20/1920*100rem)',
+					lineHeight: '1.4',
+					fontWeight: '400',
+				},
+				'.body-2': {
+					'font-size': 'calc(18/1920*100rem)',
+					lineHeight: '1.4',
+					fontWeight: '400',
+				},
+				'.body-3': {
+					'font-size': 'calc(16/1920*100rem)',
+					lineHeight: '1.4',
+					fontWeight: '400',
+				},
+				'.body-4': {
+					'font-size': 'calc(14/1920*100rem)',
+					lineHeight: '1.4',
+					fontWeight: '400',
+				},
+				'.body-5': {
+					'font-size': 'clamp(12px,calc(12/1920*100rem),calc(12/1920*100rem))',
+					lineHeight: '1.4',
+					fontWeight: '400',
+				},
+
 				'.body-14': {
 					'font-size': 'calc(14/1920*100rem)',
 				},

@@ -264,23 +264,3 @@ export function menuSpy() {
 		},
 	});
 }
-// export function indicatorSlide() {
-// 	if ($(".indicator-swipe").length > 0) {
-// 		var callback = function (entries) {
-// 			entries.forEach(function (entry) {
-// 				if (entry.isIntersecting) {
-// 					entry.target.classList.add("active");
-// 					setTimeout(function () {
-// 						entry.target.classList.remove("active");
-// 					}, 3000);
-// 				}
-// 			});
-// 		};
-
-// 		var observer = new IntersectionObserver(callback);
-// 		var animationItems = document.querySelectorAll(".indicator-swipe");
-// 		animationItems.forEach(function (item) {
-// 			observer.observe(item);
-// 		});
-// 	}
-// }
